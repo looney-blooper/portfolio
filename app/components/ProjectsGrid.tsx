@@ -118,7 +118,7 @@ export function ProjectsGrid({ className }: { className?: string }) {
           color="#13739C"
           type="Brain Tumor Detection"
           progress={progress}
-          href="https://github.com/looney-blooper/Brain-Tumor-Detector"
+          href="https://neuro-scan-theta.vercel.app/"
           dataText="View on GitHub"
         />
       </div>
