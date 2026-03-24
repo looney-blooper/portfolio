@@ -27,9 +27,10 @@ export interface AnimatedCardProps {
   progress: MotionValue<number>
   dataText?: string
   href?: string
+  className?: string
 }
 
-export function AnimatedCard({ src, alt, offset, color, type, gridId, progress, dataText = "View Website ↗", href }: AnimatedCardProps) {
+export function AnimatedCard({ src, alt, offset, color, type, gridId, progress, dataText = "View Website ↗", href, className }: AnimatedCardProps) {
   const ref = useRef<HTMLDivElement>(null)
   useCompositorSpring(ref, progress)
   return (
@@ -51,7 +52,7 @@ export function AnimatedCard({ src, alt, offset, color, type, gridId, progress, 
             "--sc": `${offset.s}`,
           } as React.CSSProperties
         }
-        className={clsx("group relative h-full w-full transform-gpu opacity-1 will-change-[transform,opacity] contain-content backface-hidden")}
+        className={clsx("group relative h-full w-full transform-gpu opacity-1 will-change-[transform,opacity] contain-content backface-hidden", className)}
       >
         <Card src={src} alt={alt} color={color} type={type} text={dataText} />
       </div>

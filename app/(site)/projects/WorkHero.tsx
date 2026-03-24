@@ -18,7 +18,7 @@ export const WorkHero: React.FC = () => {
           delay={0.6}
           className="max-w-xs text-center text-sm leading-tight tracking-tight text-slate-700 md:max-w-sm md:pr-4 md:text-base"
         >
-          A collection of what I&apos;ve actually built - from open-source libraries like React Zero-UI to production apps. See Case Studies for more details.
+          A collection of my work in Artificial Intelligence and Machine Learning—from Gated Transformers for anomaly detection to Tool-Integrated Reasoning agents.
         </AnimatedElement>
       </div>
     </div>

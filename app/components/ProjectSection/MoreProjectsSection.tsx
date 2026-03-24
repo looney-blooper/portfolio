@@ -40,7 +40,7 @@ export const MoreProjectsSection = () => {
               }
 
           return (
-            <ProjectWrapper key={project.id} {...wrapperProps}>
+            <ProjectWrapper key={project.id} {...wrapperProps} className="aspect-video overflow-hidden rounded-2xl md:aspect-[4/3] lg:aspect-video">
               <Card src={project.src} alt={project.alt} color={project.color} type={project.type} reveal={false} text={project.text} />
             </ProjectWrapper>
           )

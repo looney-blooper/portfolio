@@ -6,25 +6,25 @@ import type { Variants } from "motion"
 import { MotionUl, MotionLi } from "../utils/lazy-ui"
 
 const tech = [
-  { name: "React", src: "react" },
-  { name: "Next", src: "next" },
-  { name: "TypeScript", src: "typescript" },
   { name: "Python", src: "python" },
-  { name: "Express", src: "express" },
-  { name: "OpenAI", src: "openai" },
+  { name: "Tensorflow", src: "tensorflow" },
+  { name: "PyTorch", src: "pytorch" },
+  { name: "LangChain", src: "langchain" },
+  { name: "LangGraph", src: "langgraph" },
+  { name: "FastAPI", src: "fastapi" },
+  { name: "Django", src: "django" },
   { name: "MongoDB", src: "mongodb" },
-  { name: "PostgreSQL", src: "postgresql" },
-  { name: "Figma", src: "figma" },
-  { name: "Motion", src: "motion" },
+  { name: "AWS", src: "aws" },
+  { name: "Git", src: "git" },
 ]
 
 const services = [
-  { name: "Full Stack Development", src: "magic-wand" },
-  { name: "React Development", src: "paint-bucket" },
-  { name: "Performance Optimization", src: "web" },
-  { name: "UI/UX Design", src: "world" },
-  { name: "Code Reviews", src: "planet" },
-  { name: "Advanced Motion", src: "cube" },
+  { name: "Machine Learning", src: "ml-brain" },
+  { name: "Deep Learning", src: "dl-network" },
+  { name: "Computer Vision", src: "cv-eye" },
+  { name: "Model Optimization", src: "opt-speed" },
+  { name: "Agentic AI", src: "ai-agent" },
+  { name: "MLOps", src: "mlops-cycle" },
 ]
 
 const container: Variants = {

@@ -14,32 +14,33 @@ export const HeroV2 = () => {
             className="z-2 inline-flex items-center gap-2 self-start rounded-full border border-gray-100 bg-white px-3 py-2 text-xs font-medium shadow-lg"
           >
             <ActivityDot />
-            Seattle, WA
+            Available for opportunities
           </AnimatedElement>
 
           <h1 className="xs:text-5xl relative z-5 text-4xl leading-[1] font-medium tracking-tight text-slate-900 sm:text-6xl lg:text-7xl">
             <AnimatedElement element="span" offsetPx={20} fadeDirection="left" className="inline-block">
-              Austin Serb
+              Mithun Arulmani
             </AnimatedElement>{" "}
             <br />
             <AnimatedElement element="span" offsetPx={40} delay={0.2} fadeDirection="top" className="inline-block"></AnimatedElement>
             <AnimatedElement element="span" delay={0.4} offsetPx={20} fadeDirection="left" className="inline-block text-slate-700">
-              Portfolio
+              AI/ML Developer
             </AnimatedElement>
           </h1>
 
           <AnimatedElement element="p" delay={0.6} className="max-w-xs text-sm leading-snug tracking-tight text-slate-700 md:max-w-sm md:pr-4 md:text-base">
-            <strong className="font-semibold text-slate-900">Frontend-focused full stack developer.</strong> React & Next.js specialist. Creator of{" "}
-            <a href="https://github.com/react-zero-ui" target="_blank" rel="noopener" className="font-semibold text-slate-900">
-              React-Zero-UI
-            </a>
-            . Founder of{" "}
-            <a href="https://www.serbyte.net/" target="_blank" rel="noopener" className="font-semibold text-slate-900">
-              Serbyte Development
-            </a>
+            <strong className="font-semibold text-slate-900">AI/ML Developer</strong> with expertise in Deep Learning, Computer Vision, and Generative AI. Proven track record in building cutting-edge models and agentic workflows.
           </AnimatedElement>
 
-          <CallToActionButton />
+          <div className="flex items-center gap-6 mt-2">
+            <CallToActionButton />
+            <a 
+              href="/resume" 
+              className="text-sm font-semibold text-slate-700 underline underline-offset-4 hover:text-black transition-colors"
+            >
+              View My Resume &rarr;
+            </a>
+          </div>
         </div>
         {/* Don't remove this span */}
         <span data-stack-target-id className="xs:ml-[8%] [flex:1 _0_0px] xs:mt-20 mt-24 ml-[4%] h-1 w-2 sm:mt-11 xl:ml-[16%]" />

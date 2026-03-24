@@ -14,6 +14,8 @@ import { BottomBlurOverlay } from "./ui/BlurBottomOverlay"
 import { siteGraph } from "@/config/schemas"
 import Script from "next/script"
 import { Clarity } from "./components/ui/Clarity"
+import { PhysicsBackground } from "./components/PhysicsBackground"
+import { FloatingChatbot } from "./components/FloatingChatbot"
 
 const switzer = localFont({
   src: "./fonts/Switzer-Variable.woff2",
@@ -39,10 +41,12 @@ const RootLayout = ({ children }: { children: React.ReactNode }) => {
 
           <div className="custom:mx-auto xxs:mx-3.5 pointer-events-none absolute inset-0 z-1 max-w-6xl [background-image:url('/assets/framer-noise.png')] [background-size:128px] bg-repeat opacity-6 md:mx-5 lg:mx-8" />
           <div className={`${switzer.variable} font-switzer subpixel-antialiased`}>
-            <div className="custom:mx-auto xxs:border-x pointer-events-none absolute inset-0 z-0 mx-3.5 max-w-6xl border-gray-200 md:mx-5 lg:mx-8" />
+            <div className="custom:mx-auto xxs:border-x pointer-events-none absolute inset-0 z-[1] mx-3.5 max-w-6xl border-gray-200 md:mx-5 lg:mx-8" />
+            <PhysicsBackground />
             <BottomBlurOverlay />
             <TopBarV2 />
             {children}
+            <FloatingChatbot />
 
             <script
               id="id-site-schema"

@@ -1,4 +1,5 @@
 import { HeroV2 } from "../components/HeroV2"
+import { RubiksHeader } from "../components/RubiksHeader"
 import { ProjectsSection } from "../components/ProjectsSection"
 import { AboutSectionV2 } from "../components/AboutSectionV2"
 import { ServicesSectionV2 } from "../components/ServicesSectionV2"
@@ -11,10 +12,10 @@ import Script from "next/script"
 export const metadata: Metadata = {
   title: SITE_CONFIG.title,
   description:
-    "Explore the web developer portfolio of Austin Serb, a full-stack engineer building fast, modern web applications. See what a professional coding portfolio looks like, featuring projects in React, Next.js, and the custom-built React-Zero-UI library.",
+    "Explore the web developer portfolio of Mithun Arulmani, a full-stack engineer building fast, modern web applications. See what a professional coding portfolio looks like, featuring projects in React, Next.js, and the custom-built React-Zero-UI library.",
 
   keywords: [
-    "Austin Serb",
+    "Mithun Arulmani",
     "Web Developer Portfolio",
     "Serbyte",
     "React Zero-UI",
@@ -26,8 +27,8 @@ export const metadata: Metadata = {
 
     "React Developer Portfolio",
   ],
-  authors: [{ name: "Austin Serb" }],
-  creator: "Austin Serb",
+  authors: [{ name: "Mithun Arulmani" }],
+  creator: "Mithun Arulmani",
   alternates: {
     canonical: SITE_SLUGS.home,
   },

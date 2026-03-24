@@ -1,12 +1,13 @@
-import { Icon } from "../Icon"
+import Image from "next/image"
 import { Link } from "../../utils/Link"
 import { MobileMenuButton } from "./MobileMenuButton"
 import { MobileMenu } from "./MobileMenu"
-import { SITE_SLUGS } from "@/config/siteConfig"
+import { SITE_SLUGS, SITE_CONFIG } from "@/config/siteConfig"
 
 const navItems = [
   { name: "Projects", href: SITE_SLUGS.projects },
   { name: "About", href: SITE_SLUGS.about },
+  { name: "Resume", href: SITE_SLUGS.resume },
 ]
 
 export const TopBarV2: React.FC = () => {
@@ -19,8 +20,8 @@ export const TopBarV2: React.FC = () => {
           <div className="flex items-center gap-4 px-4 py-3 md:gap-8 md:py-2.5">
             {/* Logo */}
             <Link href="/" className="flex items-center gap-2 font-medium text-nowrap">
-              <Icon name="serbyte" height={24} width={24} className="rounded shadow-md" />
-              Austin Serb
+              <Image src={SITE_CONFIG.logo} alt="Mithun Arulmani" height={24} width={24} className="rounded-sm shadow-sm" />
+              Mithun Arulmani
             </Link>
 
             {/* Desktop Navigation */}

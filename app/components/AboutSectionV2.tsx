@@ -1,6 +1,6 @@
 import Image from "next/image"
 import clsx from "clsx"
-import profilePhoto from "../images/profile.webp"
+import profilePhoto from "../images/profile.jpg"
 import signature from "../images/signature.png"
 import { Text, Typography } from "../ui/Elements"
 import { AnimatedH2 } from "./ui/AnimatedH2"
@@ -15,7 +15,7 @@ export const AboutSectionV2 = ({ className = "" }: { className?: string }) => {
         <AnimatedH2>
           <span className="text-slate-500">About</span>
           <br />
-          Austin Serb
+          Mithun Arulmani
         </AnimatedH2>
         <div className="flex flex-col-reverse gap-12 md:flex-row md:gap-16">
           {/* ---------------- left column ---------------- */}
@@ -23,7 +23,7 @@ export const AboutSectionV2 = ({ className = "" }: { className?: string }) => {
           <div className="flex [flex:1_0_0px] flex-col gap-6">
             {/* portrait + overlay icons */}
 
-            <ImageReveal src={profilePhoto} alt="Austin Serb" className="custom-shadow aspect-[4/4.5]" />
+            <ImageReveal src={profilePhoto} alt="Mithun Arulmani" className="custom-shadow aspect-[4/4.5]" />
 
             {/* name + role */}
             <MotionDiv
@@ -32,33 +32,26 @@ export const AboutSectionV2 = ({ className = "" }: { className?: string }) => {
               viewport={{ once: true, margin: "0px 0px -100px 0px" }}
             >
               <Text as="h2" size="lg" className="font-medium">
-                Austin Serb
+                Mithun Arulmani
               </Text>
-              <p className="text-sm text-gray-500">Full-Stack Engineer (Next.js + TypeScript)</p>
+              <p className="text-sm text-gray-500">AI/ML Developer</p>
             </MotionDiv>
           </div>
           {/* ---------------- right column ---------------- */}
           <Typography as="article" size="lg" className="[flex:1.5_0_0px] space-y-8 text-slate-500">
-            <p>
-              <strong className="font-semibold text-slate-900">I build production systems and invent tools</strong> when the platform gets in the way. I created
-              <a href="https://github.com/react-zero-ui" target="_blank" rel="noopener">
-                {" "}
-                React Zero UI
-              </a>
-              . A ~350B micro-library that updates UI by flipping data-* attributes, eliminating React re-renders for UI state. This site runs on it.
-            </p>
+            <div className="space-y-4">
+              <p>
+                I build <b>intelligent</b> systems that don&apos;t just run, they reason. When existing tools fall short, I design my own, blending AI with real-world usability. From <b>RAG</b>-powered assistants to <b>computer vision</b> models, I focus on making systems that are both smart and practical.
+              </p>
+              <p>
+                I move fast from idea to working prototype, then refine with intent. My workflow leans on <b>Python, deep learning</b> frameworks, <b>APIs,</b> and <b>full-stack integration</b>. Clean pipelines, modular design, and measurable results over unnecessary complexity.
+              </p>
+              <p>
+                My <b>philosophy</b> is clarity over clutter. If a system starts feeling heavy, I strip it down, rethink it, and rebuild it sharper.
+              </p>
+            </div>
 
-            <p>
-              <strong className="font-semibold text-slate-900">I ship v1s in weeks and iterate in days</strong>. Leveraging tools server-first React, typed
-              APIs, background jobs, CI/CD, and observability. Small PRs, rapid feedback, no ceremony.
-            </p>
-            <p>
-              <strong className="font-semibold text-slate-900">My core philosophy is simplicity</strong>. if complexity balloons, I delete it and design the
-              simpler path.
-            </p>
 
-            {/* signature */}
-            <Image src={signature} alt="Austin Serb Signature" className="relative mt-6 -ml-3 h-12 w-auto" />
           </Typography>
         </div>
       </div>

@@ -1,12 +1,10 @@
 import { StaticImageData } from "next/image"
 import { Card } from "@/app/components/ProjectCard/Card"
-import iaoPreview from "@/app/images/iao-preview-v2.webp"
-import bespokePreview from "@/app/images/bespoke-preview-v2.webp"
-import automedicsPreview from "@/app/images/automedics-preview-v2.webp"
-import entitledPreview from "@/app/images/entitled-preview-v2.webp"
-import IconSpritePreview from "@/app/images/zero-icon-sprite-preview.jpg"
-import zeroPreview from "@/app/images/react-zero-ui-preview.jpg"
-import vetsChoiceInsurancePreview from "@/images/vets-choice-insurance-preview.webp"
+import gtHadPreview from "@/app/images/gt-had-preview.png"
+import pymathPreview from "@/app/images/pymath-preview.png"
+import lyfePreview from "@/app/images/lyfe-preview.png"
+import neuroscanPreview from "@/app/images/neuroscan-preview-v2.png"
+import aramAiPreview from "@/app/images/aram-ai-preview.png"
 import { Link } from "@/app/utils/Link"
 import { externalLinks, SITE_SLUGS } from "@/config/siteConfig"
 
@@ -25,98 +23,72 @@ type StaticProject = {
 
 export const STATIC_PROJECTS: StaticProject[] = [
   {
-    id: "react-zero-ui",
-    src: zeroPreview,
-    alt: "React-Zero-UI - Preview",
+    id: "gt-had",
+    src: gtHadPreview,
+    alt: "GT-HAD Preview",
     color: "#3B06D1",
-    type: "Zero Re-Render State Library",
+    type: "Hyperspectral Anomaly Detection",
     text: "View on GitHub",
-    href: externalLinks.zeroCore,
+    href: "https://github.com/looney-blooper/HyperSpectral-Image-Anomaly-Detection",
     dataText: "View on GitHub",
-    ariaLabel: "View React Zero UI on GitHub",
+    ariaLabel: "View GT-HAD on GitHub",
     isExternal: true,
   },
   {
-    id: "bespoke",
-    src: bespokePreview,
-    alt: "Bespoke Preview",
+    id: "pymath",
+    src: pymathPreview,
+    alt: "PYMATH Preview",
     color: "#024EFC",
-    type: "Automotive Styling Website",
-    text: "See Case Study",
-    href: SITE_SLUGS.projectLinks.bespoke,
-    dataText: "See Case Study",
-    ariaLabel: "See Bespoke Website Build Case Study",
-    isExternal: false,
-  },
-  {
-    id: "vets-choice",
-    src: vetsChoiceInsurancePreview,
-    alt: "Vets Choice Insurance Preview",
-    color: "#DA961AA5",
-    type: "Pet Insurance Website",
-    text: "View Website",
-    href: externalLinks.vetsChoice,
-    dataText: "View Website",
-    ariaLabel: "View Vets Choice Insurance Website",
+    type: "Tool-Integrated Reasoning Agent",
+    text: "View Project",
+    href: "https://huggingface.co/mithun017/qwen2.5-math-7b-tir-GGUF",
+    dataText: "View Project",
+    ariaLabel: "View PYMATH on HuggingFace",
     isExternal: true,
   },
   {
-    id: "zero-icon-sprite",
-    src: IconSpritePreview,
-    alt: "Zero-Icon-Sprite Preview",
-    color: "#3B06D1A5",
-    type: "SVG Build Tool",
+    id: "lyfe",
+    src: lyfePreview,
+    alt: "LYFE Preview",
+    color: "#DA961A",
+    type: "Battery Health Anomaly Detection",
     text: "View on GitHub",
-    href: externalLinks.zeroIconSprite,
+    href: "https://github.com/looney-blooper/battery_health_app",
     dataText: "View on GitHub",
-    ariaLabel: "View React Zero UI Icon Sprite on GitHub",
+    ariaLabel: "View LYFE on GitHub",
     isExternal: true,
   },
-
   {
-    id: "automedics",
-    src: automedicsPreview,
-    alt: "Automedics Preview",
-    color: "#000000",
-    type: "Automotive Repair Website",
-    text: "See Case Study",
-    href: SITE_SLUGS.projectLinks.automedics,
-    dataText: "See Case Study",
-    ariaLabel: "See Automedics Website Build Case Study",
-    isExternal: false,
-  },
-
-  {
-    id: "iron-oak",
-    src: iaoPreview,
-    alt: "IAO Preview",
+    id: "neuroscan",
+    src: neuroscanPreview,
+    alt: "NEUROSCAN Preview",
     color: "#13739C",
-    type: "Private Security Website",
-    text: "See Case Study",
-    href: SITE_SLUGS.projectLinks.iao,
-    dataText: "See Case Study",
-    ariaLabel: "See Iron & Oak Website Build Case Study",
-    isExternal: false,
+    type: "Brain Tumor Detection (MRI)",
+    text: "View on GitHub",
+    href: "https://github.com/looney-blooper/Brain-Tumor-Detector",
+    dataText: "View on GitHub",
+    ariaLabel: "View NEUROSCAN on GitHub",
+    isExternal: true,
   },
   {
-    id: "entitled",
-    src: entitledPreview,
-    alt: "Entitled Preview",
-    color: "#DA961AA5",
-    type: "Event Management Web App",
-    text: "View Website",
-    href: externalLinks.entitled,
-    dataText: "View Website",
-    ariaLabel: "View Entitled Website",
-    isExternal: true,
+    id: "aram-ai",
+    src: aramAiPreview,
+    alt: "ARAM AI Preview",
+    color: "#000000",
+    type: "Real-Time Legal Assistant",
+    text: "Contact for Demo",
+    href: "/#contact",
+    dataText: "Contact for Demo",
+    ariaLabel: "Contact for ARAM AI Demo",
+    isExternal: false,
   },
 ]
 
 export const ProjectsStatic: React.FC = () => {
   return (
-    <section className="border-t border-slate-200">
-      <div className="inside-container-small">
-        <div className="relative z-4 grid grid-cols-1 grid-rows-1 gap-4 md:grid-cols-2 md:grid-rows-2">
+    <section className="border-t border-slate-200 py-8 md:py-12">
+      <div className="mx-auto w-full max-w-5xl px-6 md:px-12">
+        <div className="relative z-4 grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">
           {STATIC_PROJECTS.map((project) => {
             const ProjectWrapper = project.isExternal ? "a" : Link
             const wrapperProps = project.isExternal
@@ -135,7 +107,7 @@ export const ProjectsStatic: React.FC = () => {
                 }
 
             return (
-              <ProjectWrapper key={project.id} {...wrapperProps}>
+              <ProjectWrapper key={project.id} {...wrapperProps} className="aspect-video overflow-hidden rounded-2xl md:aspect-[4/3] lg:aspect-video">
                 <Card src={project.src} alt={project.alt} color={project.color} type={project.type} reveal={false} text={project.text} />
               </ProjectWrapper>
             )

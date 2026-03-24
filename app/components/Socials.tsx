@@ -48,8 +48,8 @@ export const Socials: React.FC<{
       whileInView="visible"
       viewport={{ once: true, margin: "0px 0px -100px 0px" }}
     >
-      {socialLinks.map((link) => (
-        <MotionDiv variants={linkLogo} key={link.href}>
+      {socialLinks.filter(link => link.href).map((link) => (
+        <MotionDiv variants={linkLogo} key={link.icon}>
           <Link
             rel="noopener noreferrer"
             target="_blank"
